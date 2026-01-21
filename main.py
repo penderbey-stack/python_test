@@ -1,8 +1,8 @@
 def in_autotests_we_trust(a, b):
     if a == b:
-        print('passed')
+        print('PASS')
     else:
-        print('failed')
+        print('FAIL')
 
 in_autotests_we_trust(10, '10')
 
